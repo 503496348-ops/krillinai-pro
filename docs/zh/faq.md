@@ -50,7 +50,7 @@
 这是由于macOS的安全功能Gatekeeper，限制了来自未识别开发者的应用程序。要解决此问题，您必须手动删除隔离属性。
 
 1. 打开**终端**应用程序。
-2. 输入命令`xattr -cr`后跟一个空格，然后将`KrillinAI.app`文件从Finder窗口拖到终端中。命令看起来像这样：
+2. 输入命令`xattr -cr`后跟一个空格，然后将`灵感象限-Pro.app`文件从Finder窗口拖到终端中。命令看起来像这样：
     ```
     xattr -cr /Applications/KrillinAI.app
     ```

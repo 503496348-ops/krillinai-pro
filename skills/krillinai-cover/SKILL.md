@@ -1,9 +1,9 @@
 ---
 name: krillinai-cover
-description: Use when planning or documenting KrillinAI cover generation from an original video cover and prompt templates; the current CLI cover command is a reserved/planned surface unless implementation is wired in.
+description: Use when planning or documenting 灵感象限-Pro cover generation from an original video cover and prompt templates; the current CLI cover command is a reserved/planned surface unless implementation is wired in.
 ---
 
-# KrillinAI Cover
+# 灵感象限-Pro Cover
 
 Use this skill for cover generation planning. In the current CLI, `cover` is a reserved/planned surface; verify implementation before running it as a real stage.
 

@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** 为 KrillinAI CLI 增加 Agent 可编排的字幕样式 JSON 能力，让 `subtitle`、`render-horizontal`、`render-vertical` 能接收样式文件，并由 service 生成对应 ASS 样式与效果标签。
+**Goal:** 为 灵感象限-Pro CLI 增加 Agent 可编排的字幕样式 JSON 能力，让 `subtitle`、`render-horizontal`、`render-vertical` 能接收样式文件，并由 service 生成对应 ASS 样式与效果标签。
 
 **Architecture:** 新增 `internal/subtitle_style` 作为唯一的样式解析、合并、校验和 ASS 生成模块；CLI 读取默认 JSON 与用户覆盖 JSON，pipeline/service 只传递已解析的样式对象；`srtToAss` 根据样式对象生成 ASS header 和 Dialogue override tags。默认样式文件缺失时回退代码默认值，用户显式样式文件错误时直接失败。
 

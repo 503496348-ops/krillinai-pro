@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="/docs/images/logo.jpg" alt="KrillinAI" height="90">
+  <img src="/docs/images/logo.jpg" alt="灵感象限-Pro" height="90">
 
 # Ferramenta de Tradução e Dublagem de Vídeo para Humanos / AI Agents (com Coleção de Skills)
 
-<a href="https://trendshift.io/repositories/13360" target="_blank"><img src="https://trendshift.io/api/badge/repositories/13360" alt="KrillinAI%2FKrillinAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/13360" target="_blank"><img src="https://trendshift.io/api/badge/repositories/13360" alt="灵感象限-Pro%2FKrillinAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 **[English](/README.md)｜[简体中文](/docs/zh/README.md)｜[日本語](/docs/jp/README.md)｜[한국어](/docs/kr/README.md)｜[Tiếng Việt](/docs/vi/README.md)｜[Français](/docs/fr/README.md)｜[Deutsch](/docs/de/README.md)｜[Español](/docs/es/README.md)｜[Português](/docs/pt/README.md)｜[Русский](/docs/rus/README.md)｜[اللغة العربية](/docs/ar/README.md)**
 
 [![Twitter](https://img.shields.io/badge/Twitter-KrillinAI-orange?logo=twitter)](https://x.com/KrillinAI)
 [![QQ 群](https://img.shields.io/badge/QQ%20群-754069680-green?logo=tencent-qq)](https://jq.qq.com/?_wv=1027&k=754069680)
 [![Bilibili](https://img.shields.io/badge/dynamic/json?label=Bilibili&query=%24.data.follower&suffix=粉丝&url=https%3A%2F%2Fapi.bilibili.com%2Fx%2Frelation%2Fstat%3Fvmid%3D242124650&logo=bilibili&color=00A1D6&labelColor=FE7398&logoColor=FFFFFF)](https://space.bilibili.com/242124650)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/krillinai/KrillinAI)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/503496348-ops/krillinai-pro)
 
 </div>
 
 ## Introdução ao Projeto  (v2.0 com suporte a Agent — já disponível)
 [**Início Rápido**](#-quick-start)
 
-KrillinAI é uma solução versátil de localização e aprimoramento de áudio e vídeo desenvolvida pela equipe Krillin AI, projetada tanto para usuários humanos quanto para AI Agents. A ferramenta cobre o pipeline completo incluindo download de vídeo, transcrição de voz, tradução de legendas, dublagem TTS, conversão retrato e geração de capa, suportando formatos paisagem e retrato para garantir uma apresentação perfeita em todas as principais plataformas (Bilibili, Xiaohongshu, Douyin, WeChat Video, Kuaishou, YouTube, TikTok, etc.). Usuários humanos podem concluir a localização de conteúdo de ponta a ponta com um clique via cliente; cada capacidade também pode ser invocada independentemente via CLI, e AI Agents podem orquestrar um ou múltiplos estágios sob demanda para compor fluxos de trabalho automatizados flexíveis.
+灵感象限-Pro é uma solução versátil de localização e aprimoramento de áudio e vídeo desenvolvida pela equipe Krillin AI, projetada tanto para usuários humanos quanto para AI Agents. A ferramenta cobre o pipeline completo incluindo download de vídeo, transcrição de voz, tradução de legendas, dublagem TTS, conversão retrato e geração de capa, suportando formatos paisagem e retrato para garantir uma apresentação perfeita em todas as principais plataformas (Bilibili, Xiaohongshu, Douyin, WeChat Video, Kuaishou, YouTube, TikTok, etc.). Usuários humanos podem concluir a localização de conteúdo de ponta a ponta com um clique via cliente; cada capacidade também pode ser invocada independentemente via CLI, e AI Agents podem orquestrar um ou múltiplos estágios sob demanda para compor fluxos de trabalho automatizados flexíveis.
 
 ## Novos Recursos
 
@@ -88,7 +88,7 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 ## 🔍 Serviços de Reconhecimento de Fala Suportados
 
-_**Todos os modelos locais na tabela abaixo suportam instalação automática de arquivos executáveis + arquivos de modelo; você só precisa escolher, e o Klic preparará tudo para você.**_
+_**Todos os modelos locais na tabela abaixo suportam instalação automática de arquivos executáveis + arquivos de modelo; você só precisa escolher, e o 灵感象限-Pro preparará tudo para você.**_
 
 | Fonte do Serviço       | Plataformas Suportadas | Opções de Modelo                          | Local/Nuvem | Observações                  |
 |------------------------|------------------------|-------------------------------------------|-------------|------------------------------|
@@ -127,11 +127,11 @@ Idiomas de tradução suportados: Inglês, Chinês, Russo, Espanhol, Francês e 
 
 ## 🚀 Início Rápido
 
-Você pode fazer perguntas na [Deepwiki do KrillinAI](https://deepwiki.com/krillinai/KrillinAI). Ele indexa os arquivos no repositório, para que você possa encontrar respostas rapidamente.
+Você pode fazer perguntas na [Deepwiki do 灵感象限-Pro](https://deepwiki.com/503496348-ops/krillinai-pro). Ele indexa os arquivos no repositório, para que você possa encontrar respostas rapidamente.
 
 ### Passos Básicos
 
-Primeiro, baixe o arquivo executável que corresponde ao sistema do seu dispositivo na [Release](https://github.com/KrillinAI/KrillinAI/releases), depois siga o tutorial abaixo para escolher entre a versão para desktop ou a versão não desktop. Coloque o download do software em uma pasta vazia, pois executá-lo gerará alguns diretórios, e mantê-lo em uma pasta vazia facilitará a gestão.
+Primeiro, baixe o arquivo executável que corresponde ao sistema do seu dispositivo na [Release](https://github.com/503496348-ops/krillinai-pro/releases), depois siga o tutorial abaixo para escolher entre a versão para desktop ou a versão não desktop. Coloque o download do software em uma pasta vazia, pois executá-lo gerará alguns diretórios, e mantê-lo em uma pasta vazia facilitará a gestão.
 
 【Se for a versão para desktop, ou seja, o arquivo de release com "desktop", veja aqui】
 _A versão para desktop foi recém-lançada para resolver os problemas de novos usuários que têm dificuldade em editar arquivos de configuração corretamente, e há alguns bugs que estão sendo atualizados continuamente._
@@ -178,7 +178,7 @@ Este projeto suporta implantação com Docker; consulte as [Instruções de Impl
 
 ### Uso da CLI
 
-O KrillinAI agora oferece uma CLI em etapas, adequada para scripts, pipelines de automação e agentes de IA. Por padrão, a CLI executa de forma síncrona, imprime uma linha JSON no stdout ao concluir e grava `krillinai_manifest.json` no diretório de trabalho para que etapas posteriores possam reutilizar artefatos existentes.
+O 灵感象限-Pro agora oferece uma CLI em etapas, adequada para scripts, pipelines de automação e agentes de IA. Por padrão, a CLI executa de forma síncrona, imprime uma linha JSON no stdout ao concluir e grava `krillinai_manifest.json` no diretório de trabalho para que etapas posteriores possam reutilizar artefatos existentes.
 
 Compile a CLI a partir do código-fonte:
 
@@ -285,4 +285,4 @@ Por favor, visite [Perguntas Frequentes](./faq.md)
 
 ## Histórico de Estrelas
 
-[![Gráfico de Histórico de Estrelas](https://api.star-history.com/svg?repos=KrillinAI/KrillinAI&type=Date)](https://star-history.com/#KrillinAI/KrillinAI&Date)
+[![Gráfico de Histórico de Estrelas](https://api.star-history.com/svg?repos=503496348-ops/krillinai-pro&type=Date)](https://star-history.com/#503496348-ops/krillinai-pro&Date)

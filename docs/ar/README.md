@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="/docs/images/logo.jpg" alt="KrillinAI" height="90">
+  <img src="/docs/images/logo.jpg" alt="灵感象限-Pro" height="90">
 
 # أداة ترجمة ودبلجة الفيديو للبشر / وكلاء الذكاء الاصطناعي (مع مجموعة Skills)
 
-<a href="https://trendshift.io/repositories/13360" target="_blank"><img src="https://trendshift.io/api/badge/repositories/13360" alt="KrillinAI%2FKrillinAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/13360" target="_blank"><img src="https://trendshift.io/api/badge/repositories/13360" alt="灵感象限-Pro%2FKrillinAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 **[English](/README.md)｜[简体中文](/docs/zh/README.md)｜[日本語](/docs/jp/README.md)｜[한국어](/docs/kr/README.md)｜[Tiếng Việt](/docs/vi/README.md)｜[Français](/docs/fr/README.md)｜[Deutsch](/docs/de/README.md)｜[Español](/docs/es/README.md)｜[Português](/docs/pt/README.md)｜[Русский](/docs/rus/README.md)｜[اللغة العربية](/docs/ar/README.md)**
 
 [![Twitter](https://img.shields.io/badge/Twitter-KrillinAI-orange?logo=twitter)](https://x.com/KrillinAI)
 [![QQ 群](https://img.shields.io/badge/QQ%20群-754069680-green?logo=tencent-qq)](https://jq.qq.com/?_wv=1027&k=754069680)
 [![Bilibili](https://img.shields.io/badge/dynamic/json?label=Bilibili&query=%24.data.follower&suffix=粉丝&url=https%3A%2F%2Fapi.bilibili.com%2Fx%2Frelation%2Fstat%3Fvmid%3D242124650&logo=bilibili&color=00A1D6&labelColor=FE7398&logoColor=FFFFFF)](https://space.bilibili.com/242124650)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/krillinai/KrillinAI)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/503496348-ops/krillinai-pro)
 
 </div>
 
 ## مقدمة المشروع  (الإصدار 2.0 مع دعم Agent — متاح الآن)
 [**البدء السريع**](#-quick-start)
 
-KrillinAI هو حل متعدد الاستخدامات لتوطين الصوت والفيديو وتعزيزه، طوّره فريق Krillin AI وصُمِّم لكل من المستخدمين البشريين ووكلاء الذكاء الاصطناعي. تغطي الأداة المسار الكامل بما في ذلك تنزيل الفيديو، والنسخ الصوتي، وترجمة الترجمات، والتعليق الصوتي TTS، وتحويل الوضع الرأسي، وتوليد الأغلفة، مع دعم التنسيقات الأفقية والرأسية لضمان عرض مثالي على جميع المنصات الرئيسية (Bilibili، Xiaohongshu، Douyin، WeChat Video، Kuaishou، YouTube، TikTok، إلخ). يمكن للمستخدمين البشريين إنجاز توطين المحتوى من البداية إلى النهاية بنقرة واحدة عبر العميل؛ كما يمكن استدعاء كل قدرة بشكل مستقل عبر CLI، ويمكن لوكلاء الذكاء الاصطناعي تنسيق مرحلة واحدة أو مراحل متعددة حسب الحاجة لتأليف سير عمل آلية مرنة.
+灵感象限-Pro هو حل متعدد الاستخدامات لتوطين الصوت والفيديو وتعزيزه، طوّره AtomCollide-智械工坊 وصُمِّم لكل من المستخدمين البشريين ووكلاء الذكاء الاصطناعي. تغطي الأداة المسار الكامل بما في ذلك تنزيل الفيديو، والنسخ الصوتي، وترجمة الترجمات، والتعليق الصوتي TTS، وتحويل الوضع الرأسي، وتوليد الأغلفة، مع دعم التنسيقات الأفقية والرأسية لضمان عرض مثالي على جميع المنصات الرئيسية (Bilibili، Xiaohongshu، Douyin، WeChat Video، Kuaishou، YouTube، TikTok، إلخ). يمكن للمستخدمين البشريين إنجاز توطين المحتوى من البداية إلى النهاية بنقرة واحدة عبر العميل؛ كما يمكن استدعاء كل قدرة بشكل مستقل عبر CLI، ويمكن لوكلاء الذكاء الاصطناعي تنسيق مرحلة واحدة أو مراحل متعددة حسب الحاجة لتأليف سير عمل آلية مرنة.
 
 ## الميزات الجديدة
 
@@ -88,7 +88,7 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 ## 🔍 خدمات التعرف على الكلام المدعومة
 
-_**جميع النماذج المحلية في الجدول أدناه تدعم التثبيت التلقائي للملفات التنفيذية + ملفات النموذج؛ كل ما عليك هو الاختيار، وKlic سيتولى كل شيء من أجلك.**_
+_**جميع النماذج المحلية في الجدول أدناه تدعم التثبيت التلقائي للملفات التنفيذية + ملفات النموذج؛ كل ما عليك هو الاختيار، و灵感象限-Pro سيتولى كل شيء من أجلك.**_
 
 | مصدر الخدمة          | المنصات المدعومة | خيارات النموذج                             | محلي/سحابي | ملاحظات                     |
 |----------------------|-------------------|--------------------------------------------|-------------|-----------------------------|
@@ -127,11 +127,11 @@ _**جميع النماذج المحلية في الجدول أدناه تدعم 
 
 ## 🚀 البدء السريع
 
-يمكنك طرح الأسئلة على [Deepwiki of KrillinAI](https://deepwiki.com/krillinai/KrillinAI). يقوم بفهرسة الملفات في المستودع، لذا يمكنك العثور على الإجابات بسرعة.
+يمكنك طرح الأسئلة على [Deepwiki of 灵感象限-Pro](https://deepwiki.com/503496348-ops/krillinai-pro). يقوم بفهرسة الملفات في المستودع، لذا يمكنك العثور على الإجابات بسرعة.
 
 ### الخطوات الأساسية
 
-أولاً، قم بتنزيل الملف التنفيذي الذي يتناسب مع نظام جهازك من [الإصدار](https://github.com/KrillinAI/KrillinAI/releases)، ثم اتبع الدليل أدناه للاختيار بين إصدار سطح المكتب أو الإصدار غير المكتبي. ضع تحميل البرنامج في مجلد فارغ، حيث أن تشغيله سيولد بعض الدلائل، والحفاظ عليه في مجلد فارغ سيسهل الإدارة.
+أولاً، قم بتنزيل الملف التنفيذي الذي يتناسب مع نظام جهازك من [الإصدار](https://github.com/503496348-ops/krillinai-pro/releases)، ثم اتبع الدليل أدناه للاختيار بين إصدار سطح المكتب أو الإصدار غير المكتبي. ضع تحميل البرنامج في مجلد فارغ، حيث أن تشغيله سيولد بعض الدلائل، والحفاظ عليه في مجلد فارغ سيسهل الإدارة.
 
 【إذا كان إصدار سطح المكتب، أي ملف الإصدار الذي يحتوي على "desktop"، انظر هنا】
 _تم إصدار إصدار سطح المكتب حديثًا لمعالجة مشكلات المستخدمين الجدد الذين يواجهون صعوبة في تحرير ملفات التكوين بشكل صحيح، وهناك بعض الأخطاء التي يتم تحديثها باستمرار._
@@ -178,7 +178,7 @@ sudo chmod +x ./KrillinAI_1.0.0_desktop_macOS_arm64
 
 ### استخدام CLI
 
-يوفر KrillinAI الآن واجهة أوامر مرحلية مناسبة للسكريبتات وخطوط الأتمتة ووكلاء الذكاء الاصطناعي. تعمل الأوامر بشكل متزامن افتراضيًا، وتطبع في stdout سطر JSON واحدًا عند الانتهاء، وتكتب `krillinai_manifest.json` في مجلد العمل حتى تتمكن المراحل اللاحقة من إعادة استخدام المخرجات.
+يوفر 灵感象限-Pro الآن واجهة أوامر مرحلية مناسبة للسكريبتات وخطوط الأتمتة ووكلاء الذكاء الاصطناعي. تعمل الأوامر بشكل متزامن افتراضيًا، وتطبع في stdout سطر JSON واحدًا عند الانتهاء، وتكتب `krillinai_manifest.json` في مجلد العمل حتى تتمكن المراحل اللاحقة من إعادة استخدام المخرجات.
 
 بناء CLI من المصدر:
 
@@ -294,4 +294,4 @@ go build -o build/krillinai-cli ./cmd/cli
 
 ## تاريخ النجوم
 
-[![مخطط تاريخ النجوم](https://api.star-history.com/svg?repos=KrillinAI/KrillinAI&type=Date)](https://star-history.com/#KrillinAI/KrillinAI&Date)
+[![مخطط تاريخ النجوم](https://api.star-history.com/svg?repos=503496348-ops/krillinai-pro&type=Date)](https://star-history.com/#503496348-ops/krillinai-pro&Date)

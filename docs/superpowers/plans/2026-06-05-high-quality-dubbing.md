@@ -2,7 +2,7 @@
 
 > **面向 agentic workers：** 实现本计划时必须逐任务执行，并使用 `superpowers:subagent-driven-development`（推荐）或 `superpowers:executing-plans`。所有步骤使用 checkbox（`- [ ]`）跟踪。
 
-**目标：** 用参考 VideoLingo 思路的高质量配音流水线替换 KrillinAI 当前逐字幕硬对齐 TTS 算法，优先提升自然口播、时间轴稳定性和失败可诊断性。
+**目标：** 用参考 VideoLingo 思路的高质量配音流水线替换 灵感象限-Pro 当前逐字幕硬对齐 TTS 算法，优先提升自然口播、时间轴稳定性和失败可诊断性。
 
 **架构：** 新增 `internal/service/dubbing` 包，把 SRT 解析、文本清理、估时、口播改写、chunk 规划、TTS、时间轴拟合、音频拼接和视频 mux 拆开。外部接口保持不变：Web 继续调用 `Service.srtFileToSpeech(...)`，CLI 继续调用 `pipeline.GenerateTTS(...)`，最终仍输出 `tts_final_audio.wav` 和 `video_with_tts.mp4`。
 
@@ -14,7 +14,7 @@
 
 本阶段只实现 VideoLingo 配音流程中与质量直接相关的一阶能力：字幕清理、短句合并、估时、LLM 缩短口播文本、配音任务计划、分段 TTS、生成 `dub.srt`、合成 `dub.wav` 等价音轨并 mux 到视频。第一阶段不引入 Demucs、背景声保留、多说话人、口型同步和 provider 专属韵律参数。
 
-VideoLingo 的关键参考点是：`core/_8_1_audio_task.py` 会解析 SRT、合并短字幕、清理文本、按估计时长用 LLM 修剪文本并生成音频任务；后续把生成的配音音轨与视频合成。KrillinAI 本阶段用 Go 轻量实现同一类策略，但保留现有 `openai`、`aliyun`、`edge-tts` TTS 接口。
+VideoLingo 的关键参考点是：`core/_8_1_audio_task.py` 会解析 SRT、合并短字幕、清理文本、按估计时长用 LLM 修剪文本并生成音频任务；后续把生成的配音音轨与视频合成。灵感象限-Pro 本阶段用 Go 轻量实现同一类策略，但保留现有 `openai`、`aliyun`、`edge-tts` TTS 接口。
 
 ---
 

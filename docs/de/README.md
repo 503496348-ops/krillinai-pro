@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="/docs/images/logo.jpg" alt="KrillinAI" height="90">
+  <img src="/docs/images/logo.jpg" alt="灵感象限-Pro" height="90">
 
 # Video-Übersetzungs- und Synchronisationstool für Menschen / KI-Agenten (mit Skills-Sammlung)
 
-<a href="https://trendshift.io/repositories/13360" target="_blank"><img src="https://trendshift.io/api/badge/repositories/13360" alt="KrillinAI%2FKrillinAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/13360" target="_blank"><img src="https://trendshift.io/api/badge/repositories/13360" alt="灵感象限-Pro%2FKrillinAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 **[English](/README.md)｜[简体中文](/docs/zh/README.md)｜[日本語](/docs/jp/README.md)｜[한국어](/docs/kr/README.md)｜[Tiếng Việt](/docs/vi/README.md)｜[Français](/docs/fr/README.md)｜[Deutsch](/docs/de/README.md)｜[Español](/docs/es/README.md)｜[Português](/docs/pt/README.md)｜[Русский](/docs/rus/README.md)｜[اللغة العربية](/docs/ar/README.md)**
 
 [![Twitter](https://img.shields.io/badge/Twitter-KrillinAI-orange?logo=twitter)](https://x.com/KrillinAI)
 [![QQ 群](https://img.shields.io/badge/QQ%20群-754069680-green?logo=tencent-qq)](https://jq.qq.com/?_wv=1027&k=754069680)
 [![Bilibili](https://img.shields.io/badge/dynamic/json?label=Bilibili&query=%24.data.follower&suffix=粉丝&url=https%3A%2F%2Fapi.bilibili.com%2Fx%2Frelation%2Fstat%3Fvmid%3D242124650&logo=bilibili&color=00A1D6&labelColor=FE7398&logoColor=FFFFFF)](https://space.bilibili.com/242124650)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/krillinai/KrillinAI)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/503496348-ops/krillinai-pro)
 
 </div>
 
 ## Projektvorstellung  (v2.0 mit Agent-Unterstützung — jetzt verfügbar)
 [**Schnellstart**](#-quick-start)
 
-KrillinAI ist eine vielseitige Lösung zur Lokalisierung und Verbesserung von Audio und Video, die vom Krillin AI-Team entwickelt wurde und sowohl für menschliche Benutzer als auch für KI-Agenten konzipiert ist. Das Tool deckt die komplette Pipeline ab, einschließlich Video-Download, Sprachtranskription, Untertitelübersetzung, TTS-Synchronisation, Hochformat-Konvertierung und Cover-Generierung, und unterstützt sowohl Quer- als auch Hochformat für eine perfekte Präsentation auf allen wichtigen Plattformen (Bilibili, Xiaohongshu, Douyin, WeChat Video, Kuaishou, YouTube, TikTok usw.). Menschliche Benutzer können die End-to-End-Inhaltslokalisierung mit einem Klick über den Client abschließen; jede Funktion kann auch unabhängig über die CLI aufgerufen werden, und KI-Agenten können einzelne oder mehrere Stufen nach Bedarf orchestrieren, um flexible automatisierte Workflows zu erstellen.
+灵感象限-Pro ist eine vielseitige Lösung zur Lokalisierung und Verbesserung von Audio und Video, die vom AtomCollide-智械工坊 entwickelt wurde und sowohl für menschliche Benutzer als auch für KI-Agenten konzipiert ist. Das Tool deckt die komplette Pipeline ab, einschließlich Video-Download, Sprachtranskription, Untertitelübersetzung, TTS-Synchronisation, Hochformat-Konvertierung und Cover-Generierung, und unterstützt sowohl Quer- als auch Hochformat für eine perfekte Präsentation auf allen wichtigen Plattformen (Bilibili, Xiaohongshu, Douyin, WeChat Video, Kuaishou, YouTube, TikTok usw.). Menschliche Benutzer können die End-to-End-Inhaltslokalisierung mit einem 灵感象限-Pro über den Client abschließen; jede Funktion kann auch unabhängig über die CLI aufgerufen werden, und KI-Agenten können einzelne oder mehrere Stufen nach Bedarf orchestrieren, um flexible automatisierte Workflows zu erstellen.
 
 ## Neue Funktionen
 
@@ -37,7 +37,7 @@ KrillinAI ist eine vielseitige Lösung zur Lokalisierung und Verbesserung von Au
 
 🧠 **Intelligente Segmentierung**: Untertitel-Segmentierung und -Ausrichtung mit LLM
 
-🔄 **Terminologieersetzung**: Ein-Klick-Ersetzung von Fachvokabular
+🔄 **Terminologieersetzung**: Ein-灵感象限-Prok-Ersetzung von Fachvokabular
 
 🌍 **Professionelle Übersetzung**: LLM-Übersetzung mit Kontext zur Beibehaltung natürlicher Semantik
 
@@ -49,7 +49,7 @@ KrillinAI ist eine vielseitige Lösung zur Lokalisierung und Verbesserung von Au
 
 ## Effekt-Demonstration
 
-Das Bild unten zeigt den Effekt der Untertiteldatei, die nach dem Import eines 46-minütigen lokalen Videos und der Ausführung mit einem Klick ohne manuelle Anpassungen generiert wurde. Es gibt keine Auslassungen oder Überlappungen, die Segmentierung ist natürlich und die Übersetzungsqualität ist sehr hoch.
+Das Bild unten zeigt den Effekt der Untertiteldatei, die nach dem Import eines 46-minütigen lokalen Videos und der Ausführung mit einem 灵感象限-Pro ohne manuelle Anpassungen generiert wurde. Es gibt keine Auslassungen oder Überlappungen, die Segmentierung ist natürlich und die Übersetzungsqualität ist sehr hoch.
 ![Ausrichtungseffekt](/docs/images/alignment.png)
 
 <table>
@@ -88,7 +88,7 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 ## 🔍 Unterstützte Spracherkennungsdienste
 
-_**Alle lokalen Modelle in der folgenden Tabelle unterstützen die automatische Installation von ausführbaren Dateien + Modell-Dateien; Sie müssen nur auswählen, und Klic wird alles für Sie vorbereiten.**_
+_**Alle lokalen Modelle in der folgenden Tabelle unterstützen die automatische Installation von ausführbaren Dateien + Modell-Dateien; Sie müssen nur auswählen, und 灵感象限-Pro wird alles für Sie vorbereiten.**_
 
 | Dienstquelle           | Unterstützte Plattformen | Modelloptionen                             | Lokal/Cloud | Anmerkungen                     |
 |------------------------|-------------------------|-------------------------------------------|-------------|---------------------------------|
@@ -127,11 +127,11 @@ Unterstützte Übersetzungssprachen: Englisch, Chinesisch, Russisch, Spanisch, F
 
 ## 🚀 Schnellstart
 
-Sie können Fragen auf dem [Deepwiki von KrillinAI](https://deepwiki.com/krillinai/KrillinAI) stellen. Es indiziert die Dateien im Repository, sodass Sie schnell Antworten finden können.
+Sie können Fragen auf dem [Deepwiki von 灵感象限-Pro](https://deepwiki.com/503496348-ops/krillinai-pro) stellen. Es indiziert die Dateien im Repository, sodass Sie schnell Antworten finden können.
 
 ### Grundlegende Schritte
 
-Laden Sie zunächst die ausführbare Datei herunter, die mit Ihrem Gerätesystem von der [Release](https://github.com/KrillinAI/KrillinAI/releases) übereinstimmt, und folgen Sie dann dem Tutorial unten, um zwischen der Desktop-Version oder der Nicht-Desktop-Version zu wählen. Platzieren Sie den Software-Download in einem leeren Ordner, da beim Ausführen einige Verzeichnisse generiert werden, und das Halten in einem leeren Ordner erleichtert die Verwaltung.
+Laden Sie zunächst die ausführbare Datei herunter, die mit Ihrem Gerätesystem von der [Release](https://github.com/503496348-ops/krillinai-pro/releases) übereinstimmt, und folgen Sie dann dem Tutorial unten, um zwischen der Desktop-Version oder der Nicht-Desktop-Version zu wählen. Platzieren Sie den Software-Download in einem leeren Ordner, da beim Ausführen einige Verzeichnisse generiert werden, und das Halten in einem leeren Ordner erleichtert die Verwaltung.
 
 【Wenn es sich um die Desktop-Version handelt, d.h. die Release-Datei mit "desktop", siehe hier】
 _Die Desktop-Version wurde neu veröffentlicht, um die Probleme neuer Benutzer zu beheben, die Schwierigkeiten haben, Konfigurationsdateien korrekt zu bearbeiten, und es gibt einige Fehler, die kontinuierlich aktualisiert werden._
@@ -178,7 +178,7 @@ Dieses Projekt unterstützt die Docker-Bereitstellung; bitte beziehen Sie sich a
 
 ### CLI-Verwendung
 
-KrillinAI bietet jetzt eine stufenbasierte CLI für Skripte, Automatisierungspipelines und AI Agents. Die CLI läuft standardmäßig synchron, gibt nach Abschluss eine JSON-Zeile über stdout aus und schreibt `krillinai_manifest.json` in das Arbeitsverzeichnis, damit spätere Stufen vorhandene Artefakte wiederverwenden können.
+灵感象限-Pro bietet jetzt eine stufenbasierte CLI für Skripte, Automatisierungspipelines und AI Agents. Die CLI läuft standardmäßig synchron, gibt nach Abschluss eine JSON-Zeile über stdout aus und schreibt `krillinai_manifest.json` in das Arbeitsverzeichnis, damit spätere Stufen vorhandene Artefakte wiederverwenden können.
 
 CLI aus dem Quellcode bauen:
 
@@ -294,4 +294,4 @@ Bitte besuchen Sie die [Häufig gestellten Fragen](./faq.md)
 
 ## Star-Historie
 
-[![Star-Historien-Diagramm](https://api.star-history.com/svg?repos=KrillinAI/KrillinAI&type=Date)](https://star-history.com/#KrillinAI/KrillinAI&Date)
+[![Star-Historien-Diagramm](https://api.star-history.com/svg?repos=503496348-ops/krillinai-pro&type=Date)](https://star-history.com/#503496348-ops/krillinai-pro&Date)

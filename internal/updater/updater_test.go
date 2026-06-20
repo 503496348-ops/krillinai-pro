@@ -58,7 +58,7 @@ func TestRunSkipsSameVersionWithoutForce(t *testing.T) {
 		release: Release{TagName: "v2.0.3"},
 	}
 	result, err := Run(context.Background(), Request{
-		Repo:           "krillinai/KrillinAI",
+		Repo:           "503496348-ops/krillinai-pro",
 		CurrentVersion: "v2.0.3",
 	}, runner)
 	if err != nil {
@@ -90,7 +90,7 @@ func TestRunDownloadsAndReplacesCurrentExecutable(t *testing.T) {
 	}
 
 	result, err := Run(context.Background(), Request{
-		Repo:           "krillinai/KrillinAI",
+		Repo:           "503496348-ops/krillinai-pro",
 		CurrentVersion: "v2.0.2",
 		Target:         target,
 		GOOS:           "darwin",
@@ -136,7 +136,7 @@ func TestRunDownloadsWindowsUpdateBesideExecutable(t *testing.T) {
 	}
 
 	result, err := Run(context.Background(), Request{
-		Repo:           "krillinai/KrillinAI",
+		Repo:           "503496348-ops/krillinai-pro",
 		CurrentVersion: "v2.0.2",
 		Target:         target,
 		GOOS:           "windows",

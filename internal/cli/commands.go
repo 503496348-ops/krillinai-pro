@@ -196,7 +196,7 @@ Flags:
   krillinai-cli update [flags]
 
 Flags:
-  --repo <owner/name>  GitHub repository to update from (default krillinai/KrillinAI)
+  --repo <owner/name>  GitHub repository to update from (default 503496348-ops/krillinai-pro)
   --version <tag>      Specific release tag, such as v2.0.3; default latest release
   --target <file>      Executable path to replace; default current executable
   --force              Reinstall even when current version matches latest

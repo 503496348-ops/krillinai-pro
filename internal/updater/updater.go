@@ -13,7 +13,7 @@ import (
 	"strings"
 )
 
-const DefaultRepo = "krillinai/KrillinAI"
+const DefaultRepo = "503496348-ops/krillinai-pro"
 
 type Request struct {
 	Repo           string

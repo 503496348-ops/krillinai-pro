@@ -1,9 +1,9 @@
 ---
 name: krillinai-subtitle
-description: Use when generating subtitles with KrillinAI CLI from a YouTube link, Bilibili/local video, or existing media, including platform caption download, Whisper fallback, translation, bilingual SRT, and short vertical subtitle output.
+description: Use when generating subtitles with 灵感象限-Pro CLI from a YouTube link, Bilibili/local video, or existing media, including platform caption download, Whisper fallback, translation, bilingual SRT, and short vertical subtitle output.
 ---
 
-# KrillinAI Subtitle
+# 灵感象限-Pro Subtitle
 
 Use this skill for the `subtitle` stage.
 

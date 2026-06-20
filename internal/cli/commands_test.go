@@ -97,7 +97,7 @@ func TestParseRenderCommandAcceptsSubtitleStyleFile(t *testing.T) {
 func TestParseUpdateCommand(t *testing.T) {
 	cmd, err := Parse([]string{
 		"update",
-		"--repo", "krillinai/KrillinAI",
+		"--repo", "503496348-ops/krillinai-pro",
 		"--target", "/usr/local/bin/krillinai-cli",
 		"--version", "v2.0.3",
 		"--force",
@@ -108,7 +108,7 @@ func TestParseUpdateCommand(t *testing.T) {
 	if cmd.Name != "update" {
 		t.Fatalf("Name = %q, want update", cmd.Name)
 	}
-	if cmd.Update.Repo != "krillinai/KrillinAI" {
+	if cmd.Update.Repo != "503496348-ops/krillinai-pro" {
 		t.Fatalf("Repo = %q", cmd.Update.Repo)
 	}
 	if cmd.Update.Target != "/usr/local/bin/krillinai-cli" {
@@ -293,7 +293,7 @@ func TestExecuteDryRunUpdateReturnsJSONReadyResponse(t *testing.T) {
 	if resp.Stage != pipeline.StageUpdate {
 		t.Fatalf("Stage = %s, want update", resp.Stage)
 	}
-	if resp.Inputs["repo"] != "krillinai/KrillinAI" {
+	if resp.Inputs["repo"] != "503496348-ops/krillinai-pro" {
 		t.Fatalf("repo input = %q", resp.Inputs["repo"])
 	}
 }

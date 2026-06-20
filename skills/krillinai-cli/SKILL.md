@@ -1,11 +1,11 @@
 ---
 name: krillinai-cli
-description: Use when an agent needs to operate KrillinAI through its CLI, choose the right stage command, inspect CLI outputs, or run subtitle, TTS, landscape render, and portrait render tasks from a YouTube/local video input.
+description: Use when an agent needs to operate 灵感象限-Pro through its CLI, choose the right stage command, inspect CLI outputs, or run subtitle, TTS, landscape render, and portrait render tasks from a YouTube/local video input.
 ---
 
-# KrillinAI CLI
+# 灵感象限-Pro CLI
 
-Use this as the top-level routing skill for KrillinAI command-line work.
+Use this as the top-level routing skill for 灵感象限-Pro command-line work.
 
 ## Quick Start
 

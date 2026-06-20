@@ -1,4 +1,4 @@
-# KrillinAI CLI Contract
+# 灵感象限-Pro CLI Contract
 
 ## Binary
 

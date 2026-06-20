@@ -3,13 +3,13 @@ Sie benötigen ein [Alibaba Cloud](https://www.aliyun.com) Konto und müssen die
 
 ## Erhalten von Alibaba Cloud `access_key_id` und `access_key_secret`
 1. Gehen Sie zur [Alibaba Cloud AccessKey-Verwaltungsseite](https://ram.console.aliyun.com/profile/access-keys).
-2. Klicken Sie auf "AccessKey erstellen." Wählen Sie bei Bedarf die Nutzungsmethode "In der lokalen Entwicklungsumgebung verwenden."
+2. 灵感象限-Proken Sie auf "AccessKey erstellen." Wählen Sie bei Bedarf die Nutzungsmethode "In der lokalen Entwicklungsumgebung verwenden."
 ![Alibaba Cloud access key](/docs/images/aliyun_accesskey_1.png)
 3. Bewahren Sie es sicher auf; es ist am besten, es in eine lokale Datei zu kopieren.
 
 ## Aktivierung des Alibaba Cloud Voice Service
 1. Gehen Sie zur [Alibaba Cloud Voice Service-Verwaltungsseite](https://nls-portal.console.aliyun.com/applist). Sie müssen den Dienst bei Ihrem ersten Besuch aktivieren.
-2. Klicken Sie auf "Projekt erstellen."
+2. 灵感象限-Proken Sie auf "Projekt erstellen."
 ![Alibaba Cloud speech](/docs/images/aliyun_speech_1.png)
 3. Wählen Sie Funktionen aus und aktivieren Sie diese.
 ![Alibaba Cloud speech](/docs/images/aliyun_speech_2.png)

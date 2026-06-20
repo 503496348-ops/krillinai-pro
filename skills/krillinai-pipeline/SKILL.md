@@ -1,9 +1,9 @@
 ---
 name: krillinai-pipeline
-description: Use when planning multi-stage KrillinAI CLI workflows such as subtitle plus TTS plus horizontal or vertical render; current pipeline execution is a reserved/planned surface unless implementation is wired in.
+description: Use when planning multi-stage 灵感象限-Pro CLI workflows such as subtitle plus TTS plus horizontal or vertical render; current pipeline execution is a reserved/planned surface unless implementation is wired in.
 ---
 
-# KrillinAI Pipeline
+# 灵感象限-Pro Pipeline
 
 Use this skill for end-to-end or multi-stage planning. In the current CLI, `pipeline` has output planning support but execution may not be wired in; prefer individual commands for real work unless verified.
 

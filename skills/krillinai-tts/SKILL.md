@@ -1,9 +1,9 @@
 ---
 name: krillinai-tts
-description: Use when generating target-language dubbing with KrillinAI CLI from SRT subtitles, including TTS audio creation and optional dubbed video generation.
+description: Use when generating target-language dubbing with 灵感象限-Pro CLI from SRT subtitles, including TTS audio creation and optional dubbed video generation.
 ---
 
-# KrillinAI TTS
+# 灵感象限-Pro TTS
 
 Use this skill for the `tts` stage.
 

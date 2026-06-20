@@ -26,7 +26,7 @@ services:
 ```
 
 ## 持久化模型
-如果使用fasterwhisper模型， KrillinAI 会自动下载模型所需文件到`/app/models`目录和`/app/bin`目录。容器删除后，这些文件会丢失。如果需要持久化模型，可以将这两个目录映射到宿主机的目录。
+如果使用fasterwhisper模型， 灵感象限-Pro 会自动下载模型所需文件到`/app/models`目录和`/app/bin`目录。容器删除后，这些文件会丢失。如果需要持久化模型，可以将这两个目录映射到宿主机的目录。
 
 ### docker run启动
 ```bash

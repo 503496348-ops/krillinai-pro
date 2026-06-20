@@ -1,9 +1,9 @@
 ---
 name: krillinai-render-horizontal
-description: Use when rendering landscape videos with KrillinAI CLI, including original video plus bilingual subtitles or dubbed video plus target-language subtitles.
+description: Use when rendering landscape videos with 灵感象限-Pro CLI, including original video plus bilingual subtitles or dubbed video plus target-language subtitles.
 ---
 
-# KrillinAI Render Horizontal
+# 灵感象限-Pro Render Horizontal
 
 Use this skill for `render-horizontal`.
 

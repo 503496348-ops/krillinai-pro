@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="/docs/images/logo.jpg" alt="KrillinAI" height="90">
+  <img src="/docs/images/logo.jpg" alt="灵感象限-Pro" height="90">
 
 # 面向人类 / AI Agent的视频翻译配音工具（含Skills集合）
 
-<a href="https://trendshift.io/repositories/13360" target="_blank"><img src="https://trendshift.io/api/badge/repositories/13360" alt="KrillinAI%2FKrillinAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/13360" target="_blank"><img src="https://trendshift.io/api/badge/repositories/13360" alt="灵感象限-Pro%2FKrillinAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 **[English](/README.md)｜[简体中文](/docs/zh/README.md)｜[日本語](/docs/jp/README.md)｜[한국어](/docs/kr/README.md)｜[Tiếng Việt](/docs/vi/README.md)｜[Français](/docs/fr/README.md)｜[Deutsch](/docs/de/README.md)｜[Español](/docs/es/README.md)｜[Português](/docs/pt/README.md)｜[Русский](/docs/rus/README.md)｜[اللغة العربية](/docs/ar/README.md)**
 
 [![Twitter](https://img.shields.io/badge/Twitter-KrillinAI-orange?logo=twitter)](https://x.com/KrillinAI)
 [![QQ 群](https://img.shields.io/badge/QQ%20群-754069680-green?logo=tencent-qq)](https://jq.qq.com/?_wv=1027&k=754069680)
 [![Bilibili](https://img.shields.io/badge/dynamic/json?label=Bilibili&query=%24.data.follower&suffix=粉丝&url=https%3A%2F%2Fapi.bilibili.com%2Fx%2Frelation%2Fstat%3Fvmid%3D242124650&logo=bilibili&color=00A1D6&labelColor=FE7398&logoColor=FFFFFF)](https://space.bilibili.com/242124650)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/krillinai/KrillinAI)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/503496348-ops/krillinai-pro)
 
 </div>
 
 ## 项目介绍  (已发布支持Agent调用的2.0版本)
 [**快速开始**](#-quick-start)
 
-KrillinAI 是由 Krillin AI团队开发的多功能音视频本地化与增强解决方案，同时面向**人类用户**和 **AI Agent** 设计。工具覆盖视频下载、音频转录、字幕翻译、TTS 配音、竖屏转换、封面生成等完整链路，支持横屏与竖屏格式，确保在所有主要平台（Bilibili、小红书、抖音、微信视频、快手、YouTube、TikTok 等）上完美呈现。人类用户可通过客户端一键完成端到端内容本地化；每项能力也均可通过 CLI 独立调用，AI Agent 可按需编排单个或多个阶段，灵活组合成自动化工作流。
+灵感象限-Pro 是由 AtomCollide-智械工坊开发的多功能音视频本地化与增强解决方案，同时面向**人类用户**和 **AI Agent** 设计。工具覆盖视频下载、音频转录、字幕翻译、TTS 配音、竖屏转换、封面生成等完整链路，支持横屏与竖屏格式，确保在所有主要平台（Bilibili、小红书、抖音、微信视频、快手、YouTube、TikTok 等）上完美呈现。人类用户可通过客户端一键完成端到端内容本地化；每项能力也均可通过 CLI 独立调用，AI Agent 可按需编排单个或多个阶段，灵活组合成自动化工作流。
 
 ## 2.0版本新增特性
 
@@ -88,7 +88,7 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 ## 🔍 支持的语音识别服务
 
-_**下表中的所有本地模型支持可执行文件 + 模型文件的自动安装；您只需选择，Klic 将为您准备一切。**_
+_**下表中的所有本地模型支持可执行文件 + 模型文件的自动安装；您只需选择，灵感象限-Pro 将为您准备一切。**_
 
 | 服务来源              | 支持的平台         | 模型选项                             | 本地/云      | 备注                       |
 |----------------------|---------------------|--------------------------------------|--------------|-----------------------------|
@@ -127,11 +127,11 @@ _**下表中的所有本地模型支持可执行文件 + 模型文件的自动�
 
 ## 🚀 快速开始
 
-您可以在 [KrillinAI 的 Deepwiki](https://deepwiki.com/krillinai/KrillinAI) 上提问。它会索引库中的文件，因此您可以快速找到答案。
+您可以在 [灵感象限-Pro 的 Deepwiki](https://deepwiki.com/503496348-ops/krillinai-pro) 上提问。它会索引库中的文件，因此您可以快速找到答案。
 
 ### 基本步骤
 
-首先，从 [Release](https://github.com/KrillinAI/KrillinAI/releases) 下载与您的设备系统匹配的可执行文件，然后按照下面的教程选择桌面版或非桌面版。将软件下载放在一个空文件夹中，因为运行它会生成一些目录，保持在空文件夹中会使管理更容易。
+首先，从 [Release](https://github.com/503496348-ops/krillinai-pro/releases) 下载与您的设备系统匹配的可执行文件，然后按照下面的教程选择桌面版或非桌面版。将软件下载放在一个空文件夹中，因为运行它会生成一些目录，保持在空文件夹中会使管理更容易。
 
 【如果是桌面版，即带有“desktop”的发布文件，请查看这里】
 _桌面版是新发布的，旨在解决新用户在正确编辑配置文件时遇到的问题，并且有一些错误正在持续更新。_
@@ -178,7 +178,7 @@ sudo chmod +x ./KrillinAI_1.0.0_desktop_macOS_arm64
 
 ### CLI 用法
 
-KrillinAI 现在提供阶段化 CLI，适合脚本、自动化流水线和 AI Agent 调用。CLI 默认同步执行，完成后在 stdout 输出一行 JSON，并在工作目录写入 `krillinai_manifest.json`，方便后续阶段复用已有产物。
+灵感象限-Pro 现在提供阶段化 CLI，适合脚本、自动化流水线和 AI Agent 调用。CLI 默认同步执行，完成后在 stdout 输出一行 JSON，并在工作目录写入 `krillinai_manifest.json`，方便后续阶段复用已有产物。
 
 从源码构建 CLI：
 
@@ -301,4 +301,4 @@ Agent 集成约定：
 
 ## Star 历史
 
-[![Star History Chart](https://api.star-history.com/svg?repos=KrillinAI/KrillinAI&type=Date)](https://star-history.com/#KrillinAI/KrillinAI&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=503496348-ops/krillinai-pro&type=Date)](https://star-history.com/#503496348-ops/krillinai-pro&Date)

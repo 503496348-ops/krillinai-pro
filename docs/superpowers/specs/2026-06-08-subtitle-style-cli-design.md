@@ -1,12 +1,12 @@
-# KrillinAI CLI 字幕样式能力设计
+# 灵感象限-Pro CLI 字幕样式能力设计
 
 日期：2026-06-08
 
 ## 背景
 
-KrillinAI 当前烧录字幕时使用固定 ASS 样式。横屏和竖屏分别写死在 `types.AssHeaderHorizontal`、`types.AssHeaderVertical`，`srtToAss` 再以 `Major` 和 `Minor` 两个 ASS Style 名生成 Dialogue。这个方式能稳定产出视频，但外部 Agent 无法为不同视频类型、内容调性和发布平台定制字幕的颜色、字号、位置、描边、阴影、淡入淡出等视觉效果。
+灵感象限-Pro 当前烧录字幕时使用固定 ASS 样式。横屏和竖屏分别写死在 `types.AssHeaderHorizontal`、`types.AssHeaderVertical`，`srtToAss` 再以 `Major` 和 `Minor` 两个 ASS Style 名生成 Dialogue。这个方式能稳定产出视频，但外部 Agent 无法为不同视频类型、内容调性和发布平台定制字幕的颜色、字号、位置、描边、阴影、淡入淡出等视觉效果。
 
-本轮目标是补齐 KrillinAI CLI 的基座能力。上层 Agent 会基于 CLI 自动生成样式、调用渲染、检查产物，并可能在后续提供 HTML 设计器。本轮不做 HTML 设计器，但要让 CLI 和样式文件成为稳定、可编排、可校验的接口。
+本轮目标是补齐 灵感象限-Pro CLI 的基座能力。上层 Agent 会基于 CLI 自动生成样式、调用渲染、检查产物，并可能在后续提供 HTML 设计器。本轮不做 HTML 设计器，但要让 CLI 和样式文件成为稳定、可编排、可校验的接口。
 
 ## 目标
 

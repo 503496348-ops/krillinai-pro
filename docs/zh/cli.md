@@ -1,6 +1,6 @@
-# KrillinAI CLI 能力总结
+# 灵感象限-Pro CLI 能力总结
 
-KrillinAI 提供一套阶段化命令行工具，适用于脚本编排、CI/CD 流水线以及 AI Agent 调用。所有命令默认同步执行，完成后向 stdout 输出 JSON 结果。
+灵感象限-Pro 提供一套阶段化命令行工具，适用于脚本编排、CI/CD 流水线以及 AI Agent 调用。所有命令默认同步执行，完成后向 stdout 输出 JSON 结果。
 
 ## 命令总览
 
@@ -356,7 +356,7 @@ krillinai status
 
 ## CLI 与 Manifest 的协作模式
 
-KrillinAI CLI 的命令设计为**可独立执行**：每个命令可以单独运行，也可以串联使用。串联时，后续命令通过读取前一步生成的 `krillinai_manifest.json` 获取输入文件路径，实现无缝衔接。
+灵感象限-Pro CLI 的命令设计为**可独立执行**：每个命令可以单独运行，也可以串联使用。串联时，后续命令通过读取前一步生成的 `krillinai_manifest.json` 获取输入文件路径，实现无缝衔接。
 
 **典型工作流：**
 
@@ -379,7 +379,7 @@ krillinai pipeline --outputs "subtitle,tts,horizontal-bilingual"
 
 ## Agent 集成指南
 
-AI Agent 调用 KrillinAI CLI 时，应遵循以下约定：
+AI Agent 调用 灵感象限-Pro CLI 时，应遵循以下约定：
 
 1. **输出解析**：优先解析 stdout 的 JSON 行，不要依赖日志输出
 2. **错误处理**：根据 `error.kind` 字段决定是否重试（`retryable` → 重试，`usage` → 修正参数，`dependency` → 引导用户安装依赖）

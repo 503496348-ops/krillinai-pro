@@ -1,23 +1,23 @@
 <div align="center">
-  <img src="/docs/images/logo.jpg" alt="KrillinAI" height="90">
+  <img src="/docs/images/logo.jpg" alt="灵感象限-Pro" height="90">
 
 # 人間 / AI Agent向けビデオ翻訳・吹き替えツール（Skillsコレクション内蔵）
 
-<a href="https://trendshift.io/repositories/13360" target="_blank"><img src="https://trendshift.io/api/badge/repositories/13360" alt="KrillinAI%2FKrillinAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/13360" target="_blank"><img src="https://trendshift.io/api/badge/repositories/13360" alt="灵感象限-Pro%2FKrillinAI | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 **[English](/README.md)｜[简体中文](/docs/zh/README.md)｜[日本語](/docs/jp/README.md)｜[한국어](/docs/kr/README.md)｜[Tiếng Việt](/docs/vi/README.md)｜[Français](/docs/fr/README.md)｜[Deutsch](/docs/de/README.md)｜[Español](/docs/es/README.md)｜[Português](/docs/pt/README.md)｜[Русский](/docs/rus/README.md)｜[اللغة العربية](/docs/ar/README.md)**
 
 [![Twitter](https://img.shields.io/badge/Twitter-KrillinAI-orange?logo=twitter)](https://x.com/KrillinAI)
 [![QQ 群](https://img.shields.io/badge/QQ%20群-754069680-green?logo=tencent-qq)](https://jq.qq.com/?_wv=1027&k=754069680)
 [![Bilibili](https://img.shields.io/badge/dynamic/json?label=Bilibili&query=%24.data.follower&suffix=ファン&url=https%3A%2F%2Fapi.bilibili.com%2Fx%2Frelation%2Fstat%3Fvmid%3D242124650&logo=bilibili&color=00A1D6&labelColor=FE7398&logoColor=FFFFFF)](https://space.bilibili.com/242124650)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/krillinai/KrillinAI)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/503496348-ops/krillinai-pro)
 
 </div>
 
 ## プロジェクト紹介  (Agent対応v2.0版 — リリース済み)
 [**クイックスタート**](#-quick-start)
 
-KrillinAIは、Krillin AIチームが開発した多目的な音声・動画ローカリゼーション・強化ソリューションで、人間のユーザーとAI Agent両方のために設計されています。動画ダウンロード、音声転写、字幕翻訳、TTS吹き替え、縦向き変換、カバー生成など完全なパイプラインをカバーし、横向きと縦向きの両形式をサポートして、すべての主要プラットフォーム（Bilibili、Xiaohongshu、Douyin、WeChat Video、Kuaishou、YouTube、TikTokなど）での完璧なプレゼンテーションを保証します。人間のユーザーはクライアントからワンクリックでエンドツーエンドのコンテンツローカリゼーションを完了できます。各機能はCLIから独立して呼び出すこともでき、AI Agentは必要に応じて単一または複数のステージを編成して、柔軟な自動化ワークフローを構成できます。
+灵感象限-Proは、AtomCollide-智械工坊が開発した多目的な音声・動画ローカリゼーション・強化ソリューションで、人間のユーザーとAI Agent両方のために設計されています。動画ダウンロード、音声転写、字幕翻訳、TTS吹き替え、縦向き変換、カバー生成など完全なパイプラインをカバーし、横向きと縦向きの両形式をサポートして、すべての主要プラットフォーム（Bilibili、Xiaohongshu、Douyin、WeChat Video、Kuaishou、YouTube、TikTokなど）での完璧なプレゼンテーションを保証します。人間のユーザーはクライアントからワンクリックでエンドツーエンドのコンテンツローカリゼーションを完了できます。各機能はCLIから独立して呼び出すこともでき、AI Agentは必要に応じて単一または複数のステージを編成して、柔軟な自動化ワークフローを構成できます。
 
 ## 新機能
 
@@ -88,7 +88,7 @@ https://github.com/user-attachments/assets/c2c7b528-0ef8-4ba9-b8ac-f9f92f6d4e71
 
 ## 🔍 サポートされている音声認識サービス
 
-_**以下の表のすべてのローカルモデルは、実行可能ファイルとモデルファイルの自動インストールをサポートしています。選択するだけで、Klicがすべてを準備します。**_
+_**以下の表のすべてのローカルモデルは、実行可能ファイルとモデルファイルの自動インストールをサポートしています。選択するだけで、灵感象限-Proがすべてを準備します。**_
 
 | サービスソース          | サポートされているプラットフォーム | モデルオプション                             | ローカル/クラウド | 備考                     |
 |------------------------|---------------------|------------------------------------------|-------------|-----------------------------|
@@ -127,11 +127,11 @@ _**以下の表のすべてのローカルモデルは、実行可能ファイ�
 
 ## 🚀 クイックスタート
 
-[Deepwiki of KrillinAI](https://deepwiki.com/krillinai/KrillinAI)で質問できます。リポジトリ内のファイルをインデックス化しているので、迅速に回答を見つけることができます。
+[Deepwiki of 灵感象限-Pro](https://deepwiki.com/503496348-ops/krillinai-pro)で質問できます。リポジトリ内のファイルをインデックス化しているので、迅速に回答を見つけることができます。
 
 ### 基本ステップ
 
-まず、[Release](https://github.com/KrillinAI/KrillinAI/releases)からデバイスシステムに合った実行可能ファイルをダウンロードし、以下のチュートリアルに従ってデスクトップ版または非デスクトップ版を選択します。ソフトウェアのダウンロードは空のフォルダーに配置してください。実行するといくつかのディレクトリが生成されるため、空のフォルダーに保管することで管理が容易になります。
+まず、[Release](https://github.com/503496348-ops/krillinai-pro/releases)からデバイスシステムに合った実行可能ファイルをダウンロードし、以下のチュートリアルに従ってデスクトップ版または非デスクトップ版を選択します。ソフトウェアのダウンロードは空のフォルダーに配置してください。実行するといくつかのディレクトリが生成されるため、空のフォルダーに保管することで管理が容易になります。
 
 【デスクトップ版の場合、「desktop」を含むリリースファイルを参照】
 _デスクトップ版は、新しいユーザーが設定ファイルを正しく編集するのに苦労する問題に対処するために新たにリリースされており、いくつかのバグが継続的に更新されています。_
@@ -178,7 +178,7 @@ sudo chmod +x ./KrillinAI_1.0.0_desktop_macOS_arm64
 
 ### CLIの使い方
 
-KrillinAI は、スクリプト、自動化パイプライン、AI Agent から呼び出しやすい段階型 CLI を提供しています。CLI はデフォルトで同期実行され、完了時に stdout に 1 行の JSON を出力し、作業ディレクトリに `krillinai_manifest.json` を書き込みます。これにより、後続の段階で既存の成果物を再利用できます。
+灵感象限-Pro は、スクリプト、自動化パイプライン、AI Agent から呼び出しやすい段階型 CLI を提供しています。CLI はデフォルトで同期実行され、完了時に stdout に 1 行の JSON を出力し、作業ディレクトリに `krillinai_manifest.json` を書き込みます。これにより、後続の段階で既存の成果物を再利用できます。
 
 ソースから CLI をビルドします：
 
@@ -294,4 +294,4 @@ Agent 連携の規約：
 
 ## スター履歴
 
-[![スター履歴チャート](https://api.star-history.com/svg?repos=KrillinAI/KrillinAI&type=Date)](https://star-history.com/#KrillinAI/KrillinAI&Date)
+[![スター履歴チャート](https://api.star-history.com/svg?repos=503496348-ops/krillinai-pro&type=Date)](https://star-history.com/#503496348-ops/krillinai-pro&Date)

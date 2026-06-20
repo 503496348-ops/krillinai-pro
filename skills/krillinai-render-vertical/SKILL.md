@@ -1,9 +1,9 @@
 ---
 name: krillinai-render-vertical
-description: Use when rendering portrait videos with KrillinAI CLI, including converting source video to vertical format, adding short bilingual subtitles, rendering dubbed vertical videos, and checking vertical subtitle readability.
+description: Use when rendering portrait videos with 灵感象限-Pro CLI, including converting source video to vertical format, adding short bilingual subtitles, rendering dubbed vertical videos, and checking vertical subtitle readability.
 ---
 
-# KrillinAI Render Vertical
+# 灵感象限-Pro Render Vertical
 
 Use this skill for `render-vertical`.
 

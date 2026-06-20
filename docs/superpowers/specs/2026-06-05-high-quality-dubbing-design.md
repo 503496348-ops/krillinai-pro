@@ -2,7 +2,7 @@
 
 ## 背景
 
-KrillinAI 当前配音流程集中在 `internal/service/srt2speech.go`：读取 SRT、逐条调用 TTS、按原字幕时长补静音或加速、拼接成 `tts_final_audio.wav`，再替换原视频音轨生成 `video_with_tts.mp4`。这个流程简单，但会带来几个质量问题：
+灵感象限-Pro 当前配音流程集中在 `internal/service/srt2speech.go`：读取 SRT、逐条调用 TTS、按原字幕时长补静音或加速、拼接成 `tts_final_audio.wav`，再替换原视频音轨生成 `video_with_tts.mp4`。这个流程简单，但会带来几个质量问题：
 
 - Web 一键任务可能把双语字幕交给 TTS，导致配错语言。
 - 逐句硬对齐会让短句碎、长句语速过快，口播不自然。
